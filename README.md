@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # EstateVoice
 
 EstateVoice is a responsive real-estate outbound calling dashboard built with Next.js, Hoomanlabs, and Supabase. It starts AI-assisted homeowner qualification calls, stores completed conversations through a webhook, and presents transcripts, summaries, qualification signals, callback requirements, and recordings in a single operations dashboard.
@@ -19,14 +18,14 @@ EstateVoice is a responsive real-estate outbound calling dashboard built with Ne
 
 ## Technology Stack
 
-| Layer | Technology |
-| --- | --- |
-| Application | Next.js 16 App Router, React 19, TypeScript |
-| Styling | CSS Modules and global CSS |
-| Database | Supabase Postgres |
-| Voice automation | Hoomanlabs outbound campaigns and webhooks |
-| Phone validation | `libphonenumber-js` |
-| Deployment | Vercel or any Node.js-compatible platform |
+| Layer            | Technology                                  |
+| ---------------- | ------------------------------------------- |
+| Application      | Next.js 16 App Router, React 19, TypeScript |
+| Styling          | CSS Modules and global CSS                  |
+| Database         | Supabase Postgres                           |
+| Voice automation | Hoomanlabs outbound campaigns and webhooks  |
+| Phone validation | `libphonenumber-js`                         |
+| Deployment       | Vercel or any Node.js-compatible platform   |
 
 ## Architecture
 
@@ -117,15 +116,15 @@ On Windows PowerShell:
 Copy-Item .env.example .env.local
 ```
 
-| Variable | Required | Purpose |
-| --- | --- | --- |
-| `NEXT_PUBLIC_SUPABASE_URL` | Yes | Supabase project URL |
-| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Yes | Supabase public/anonymous key |
-| `SUPABASE_SERVICE_ROLE_KEY` | Recommended | Server-side webhook database writes |
-| `HOOMANLABS_API_KEY` | Yes | Hoomanlabs API authentication |
-| `HOOMANLABS_CAMPAIGN_ID` | Yes | Outbound campaign identifier |
-| `HOOMANLABS_AGENT_ID` | Yes | Voice agent identifier |
-| `HOOMANLABS_WEBHOOK_SECRET` | No | Reserved for webhook-signature validation |
+| Variable                        | Required    | Purpose                                   |
+| ------------------------------- | ----------- | ----------------------------------------- |
+| `NEXT_PUBLIC_SUPABASE_URL`      | Yes         | Supabase project URL                      |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Yes         | Supabase public/anonymous key             |
+| `SUPABASE_SERVICE_ROLE_KEY`     | Recommended | Server-side webhook database writes       |
+| `HOOMANLABS_API_KEY`            | Yes         | Hoomanlabs API authentication             |
+| `HOOMANLABS_CAMPAIGN_ID`        | Yes         | Outbound campaign identifier              |
+| `HOOMANLABS_AGENT_ID`           | Yes         | Voice agent identifier                    |
+| `HOOMANLABS_WEBHOOK_SECRET`     | No          | Reserved for webhook-signature validation |
 
 Never commit `.env.local` or production credentials. Environment files are ignored by Git.
 
@@ -219,11 +218,11 @@ For asynchronous tool execution:
 
 ## API Routes
 
-| Method | Route | Description |
-| --- | --- | --- |
-| `POST` | `/api/calls/trigger` | Validates the lead and creates a Hoomanlabs outbound task |
-| `POST` | `/api/webhooks/hoomanlabs` | Receives call completion data and upserts it into Supabase |
-| `POST` | `/api/tools/property-estimate` | Returns an initial property estimate to the voice agent |
+| Method | Route                          | Description                                                |
+| ------ | ------------------------------ | ---------------------------------------------------------- |
+| `POST` | `/api/calls/trigger`           | Validates the lead and creates a Hoomanlabs outbound task  |
+| `POST` | `/api/webhooks/hoomanlabs`     | Receives call completion data and upserts it into Supabase |
+| `POST` | `/api/tools/property-estimate` | Returns an initial property estimate to the voice agent    |
 
 ## Available Scripts
 
@@ -295,6 +294,3 @@ Use the current `supabase_schema.sql`. Its enum blocks catch `duplicate_object`,
 ## License
 
 No license has been specified. All rights are reserved by the repository owner unless a license is added.
-=======
-# RealEstate-ai
->>>>>>> fb02dd15bf220e480ba91f256ed35b077426e3e4
