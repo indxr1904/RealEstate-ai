@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --background: #070b16;
+  --foreground: #f4f7ff;
+  --primary: #8b7cff;
+  --primary-bright: #a69cff;
+  --cyan: #42d7e8;
+  --success: #45d6a5;
+  --danger: #ff6f91;
+  --muted: #8d98b3;
+  --glass: rgba(16, 23, 43, 0.67);
+  --glass-strong: rgba(18, 27, 51, 0.88);
+  --glass-border: rgba(255, 255, 255, 0.09);
+  --font-family: 'DM Sans', Arial, sans-serif;
+}
+
+* { box-sizing: border-box; padding: 0; margin: 0; }
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  color-scheme: dark;
+  background: var(--background);
+}
+body {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: var(--foreground);
+  background:
+    radial-gradient(circle at 8% 0%, rgba(110, 87, 255, 0.2), transparent 34rem),
+    radial-gradient(circle at 95% 15%, rgba(31, 199, 215, 0.12), transparent 30rem),
+    radial-gradient(circle at 50% 100%, rgba(49, 91, 190, 0.1), transparent 36rem),
+    linear-gradient(145deg, #080c18 0%, #0b1020 48%, #070a14 100%);
+  background-attachment: fixed;
+  font-family: var(--font-family);
+}
+h1, h2, h3, h4, h5, h6 { font-weight: 700; letter-spacing: -0.025em; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; }
+button { border: 0; cursor: pointer; transition: all 0.2s ease; }
+input, select, textarea { outline: none; transition: border-color 0.2s, box-shadow 0.2s, background 0.2s; }
+::selection { color: #fff; background: #7566e8; }
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: #090d18; }
+::-webkit-scrollbar-thumb { background: #2a3450; border-radius: 999px; }
+::-webkit-scrollbar-thumb:hover { background: #3b496c; }
