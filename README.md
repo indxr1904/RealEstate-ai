@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # EstateVoice
 
 EstateVoice is a responsive real-estate outbound calling dashboard built with Next.js, Hoomanlabs, and Supabase. It starts AI-assisted homeowner qualification calls, stores completed conversations through a webhook, and presents transcripts, summaries, qualification signals, callback requirements, and recordings in a single operations dashboard.
@@ -295,6 +294,5 @@ Use the current `supabase_schema.sql`. Its enum blocks catch `duplicate_object`,
 ## License
 
 No license has been specified. All rights are reserved by the repository owner unless a license is added.
-=======
-# RealEstate-ai
->>>>>>> fb02dd15bf220e480ba91f256ed35b077426e3e4
+
+
